@@ -1,0 +1,52 @@
+# ===============================
+# Unity generated folders
+# ===============================
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+
+# ===============================
+# Unity files
+# ===============================
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# ===============================
+# OS generated files (macOS)
+# ===============================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# ===============================
+# IDE files
+# ===============================
+.vscode/
+.idea/
+
+# ===============================
+# Crash Reports
+# ===============================
+sysinfo.txt
+
+# ===============================
+# Packages lock (GIỮ LẠI)
+# ===============================
+!Packages/manifest.json
+!Packages/packages-lock.json
+
